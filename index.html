@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <header class="site-header" id="top">
@@ -23,7 +23,6 @@
         <a href="#why">Why FastCorr</a>
         <a href="#premium">Premium</a>
         <a href="#pricing">Pricing</a>
-        <a class="btn btn-primary nav-cta-mobile" href="https://fast-corr.web.app/#/landing-view" target="_blank" rel="noopener noreferrer">Get started</a>
       </nav>
       <a class="btn btn-primary nav-cta" href="https://fast-corr.web.app/#/landing-view" target="_blank" rel="noopener noreferrer">Get started</a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
@@ -201,29 +200,37 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-grid">
-      <div>
-        <img src="assets/logo-with-tag.png" alt="FastCorr — Your leading correspondent and messenger" class="footer-logo" />
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-brand-mark" href="index.html">
+          <img src="assets/logo-with-tag.png" alt="FastCorr — Your leading correspondent and messenger" />
+        </a>
       </div>
-      <div class="footer-meta">
-        <p>Legal Correspondent Management System</p>
-        <p class="footer-links">
-          <a href="security-policy.html">Security Policy</a>
-          <span aria-hidden="true">·</span>
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <span aria-hidden="true">·</span>
-          <a href="terms-of-service.html">Terms of Service</a>
-          <span aria-hidden="true">·</span>
-          <a href="cookie-policy.html">Cookie Policy</a>
-          <span aria-hidden="true">·</span>
-          <a href="compliance.html">Compliance</a>
-          <span aria-hidden="true">·</span>
-          <a href="refund-policy.html">Refund Policy</a>
-        </p>
-        <p>Sales: <a href="mailto:brian@fastcorr.co.za">brian@fastcorr.co.za</a> · General: <a href="mailto:info@fastcorr.co.za">info@fastcorr.co.za</a> · Technical: <a href="mailto:danny@fastcorr.co.za">danny@fastcorr.co.za</a></p>
-        <p>Brian Jacobs · <a href="tel:+27847360178">+27 84 736 0178</a></p>
-        <p>&copy; <span id="year"></span> FastCorr. All rights reserved.</p>
+      <nav class="footer-col" aria-label="Policies">
+        <p class="footer-heading">Policies</p>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="security-policy.html">Security Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="cookie-policy.html">Cookie Policy</a></li>
+          <li><a href="compliance.html">Compliance</a></li>
+          <li><a href="refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-heading">Contact</p>
+        <ul class="footer-contact">
+          <li><span>Sales</span><a href="mailto:brian@fastcorr.co.za">brian@fastcorr.co.za</a></li>
+          <li><span>General</span><a href="mailto:info@fastcorr.co.za">info@fastcorr.co.za</a></li>
+          <li><span>Technical</span><a href="mailto:danny@fastcorr.co.za">danny@fastcorr.co.za</a></li>
+          <li><span>Phone</span><a href="tel:+27847360178">Brian Jacobs · +27 84 736 0178</a></li>
+        </ul>
       </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">Operated by FASTCORR (Pty) Ltd <span>Reg No: 2025/442285/07</span><span>Unit B303, Eco Park East Estate, 14 Panfluit Street, Centurion, Gauteng, 0154</span></p>
+      <p>&copy; <span id="year"></span> FastCorr. All rights reserved.</p>
     </div>
   </footer>
 
