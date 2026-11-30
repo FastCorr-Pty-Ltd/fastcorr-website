@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security Policy — FastCorr</title>
+  <meta name="description" content="How FastCorr protects legal matters, case files, delivery records, and financial transactions for South African law firms." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-policy">
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand-mark" href="index.html" aria-label="FastCorr home">
+        <img src="assets/logo.png" alt="FastCorr" width="40" height="40" />
+        <span>FastCorr</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#why">Why FastCorr</a>
+        <a href="index.html#premium">Premium</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn btn-primary nav-cta-mobile" href="https://fast-corr.web.app/#/landing-view" target="_blank" rel="noopener noreferrer">Get started</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="https://fast-corr.web.app/#/landing-view" target="_blank" rel="noopener noreferrer">Get started</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="policy-hero">
+      <div class="policy-hero-inner">
+        <p class="policy-eyebrow"><a href="index.html">Home</a> · Security Policy</p>
+        <h1>Security Policy &amp; Client Data Protection</h1>
+        <p class="lede">
+          How FastCorr protects legal matters, case files, delivery records, and financial transactions
+          for law firms, insurance companies, and legal practitioners.
+        </p>
+        <p class="policy-meta">
+          <span>Effective: 26 November 2026</span>
+          <span>Official client security policy</span>
+        </p>
+      </div>
+    </section>
+
+    <article class="policy-doc section">
+      <section class="policy-block" id="purpose">
+        <h2>1. Purpose and core commitments</h2>
+        <p>
+          FastCorr provides legal logistics, courier dispatch, and matter management for law firms
+          and corporate legal departments. The platform holds active case files, client identities,
+          court papers, chain-of-custody delivery records, and financial ledger data.
+        </p>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Guarantee</th>
+                <th>What it means</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Session authentication</strong></td>
+                <td>Unauthenticated access is blocked. Every request requires a verified session.</td>
+              </tr>
+              <tr>
+                <td><strong>Law firm isolation</strong></td>
+                <td>A firm can view and work only with its own cases, files, and billing. Cross-firm access is blocked.</td>
+              </tr>
+              <tr>
+                <td><strong>Courier scoping</strong></td>
+                <td>Messengers update delivery milestones only. They cannot read case files, pleadings, or case messages.</td>
+              </tr>
+              <tr>
+                <td><strong>Office-scoped staff</strong></td>
+                <td>FastCorr staff see the matters and jobs of their own office, unless they are a senior administrator.</td>
+              </tr>
+              <tr>
+                <td><strong>No self-promotion</strong></td>
+                <td>Users and staff cannot change their own permissions.</td>
+              </tr>
+              <tr>
+                <td><strong>Server-verified payments</strong></td>
+                <td>Card payments run through Paystack on the server. A user cannot mark a bill as paid from the app.</td>
+              </tr>
+              <tr>
+                <td><strong>Immutable records</strong></td>
+                <td>Handover logs, delivery timestamps, assignments, and payment records are append-only.</td>
+              </tr>
+              <tr>
+                <td><strong>Encryption</strong></td>
+                <td>Records are hosted on Google Cloud, encrypted in transit with TLS 1.2 or later and at rest with AES-256.</td>
+              </tr>
+              <tr>
+                <td><strong>Contained exposure</strong></td>
+                <td>A stolen lawyer password exposes that lawyer’s firm only. It does not open every firm, the payment keys, or the ledgers.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-block" id="architecture">
+        <h2>2. Three doors, six kinds of information</h2>
+        <p>Three applications open the same locked filing room. Access is separated at the door.</p>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Door</th>
+                <th>Who uses it</th>
+                <th>What they may do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lawyer app</strong></td>
+                <td>Law firm partners, advocates, attorneys, and firm staff</td>
+                <td>Manage the firm’s cases, court jobs, deliveries, billing, receipts, and firm users</td>
+              </tr>
+              <tr>
+                <td><strong>Office app</strong></td>
+                <td>FastCorr office managers, secretaries, and administrators</td>
+                <td>Dispatch couriers, manage the office queue, allocate hearings, and handle support</td>
+              </tr>
+              <tr>
+                <td><strong>Messenger app</strong></td>
+                <td>Field couriers and drivers</td>
+                <td>Accept an assigned job, scan the barcode, record the handover, and update the delivery stage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ol>
+          <li><strong>Identity and firm profiles.</strong> Accounts, firm registration, roles, contacts, and office affiliation.</li>
+          <li><strong>Matter and court records.</strong> Case titles, reference numbers, court details, status, hearing dates, and tracking notes.</li>
+          <li><strong>Case documents and tracking labels.</strong> Uploaded pleadings and the delivery label. The label does not contain the document.</li>
+          <li><strong>Communications.</strong> Matter threads, delivery messages, and administrative notifications.</li>
+          <li><strong>Chain of custody.</strong> Collection times, dispatch logs, handover signatures, proof of delivery, and the audit trail.</li>
+          <li><strong>Financial records.</strong> Invoices, receipts, Paystack references, credit balances, pricing, and fee breakdowns.</li>
+        </ol>
+        <p>
+          A messenger’s live location is used only to route an active delivery. It is not stored as part of the client’s case file.
+        </p>
+      </section>
+
+      <section class="policy-block" id="access">
+        <h2>3. How access is checked</h2>
+        <p>Every read, write, update, or delete must pass three gates. If any gate fails, the request is refused.</p>
+        <ol>
+          <li><strong>Identity.</strong> The request carries a valid session token for a signed-in user.</li>
+          <li><strong>Boundary.</strong> That user belongs to the firm, the assigned office, or the active delivery on the record.</li>
+          <li><strong>Permission.</strong> Their role is allowed to perform that specific action.</li>
+        </ol>
+        <p>
+          The default is deny. A record that has not been opened to that person stays shut.
+        </p>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Record</th>
+                <th>Who can reach it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Case files and messages</strong></td>
+                <td>Lawyers of the owning firm, assigned FastCorr staff, or a senior administrator. Messengers have no access.</td>
+              </tr>
+              <tr>
+                <td><strong>Delivery records</strong></td>
+                <td>The requesting firm, the handling office, and the courier assigned to that delivery.</td>
+              </tr>
+              <tr>
+                <td><strong>Firm billing and credit</strong></td>
+                <td>Signed-in users of that firm. Another firm cannot see it.</td>
+              </tr>
+              <tr>
+                <td><strong>Card payments</strong></td>
+                <td>Started and verified on the server with Paystack. The app cannot change payment state or the credit balance.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-block" id="signin">
+        <h2>4. Signing in</h2>
+        <ul>
+          <li>The app does not store the password, and the password is not sent again on ordinary requests.</li>
+          <li>A successful sign-in issues a session token. Passwords are hashed. A plain-text password is never stored and never emailed.</li>
+          <li>Password reset uses a time-limited email link.</li>
+          <li>Changing an email or a password requires the current password again.</li>
+          <li>Weak passwords are rejected.</li>
+          <li>A login with no matching lawyer profile is refused.</li>
+          <li>Firm administrators invite new lawyers. The new person sets their own password.</li>
+          <li>Roles are set by an administrator and cannot be changed by the user.</li>
+          <li>The lawyer app locks after two hours of no use.</li>
+          <li>Premium and quotas are decided on the server from verified payment history. A lawyer cannot switch Premium on from their own profile.</li>
+        </ul>
+        <p>
+          A second factor, such as a phone code or an authenticator app, is on the product roadmap.
+          Protection today is the password, the reset email, re-authentication before a change, and the two-hour lock.
+        </p>
+      </section>
+
+      <section class="policy-block" id="firms">
+        <h2>5. One firm cannot open another firm’s file</h2>
+        <p>A case can be retrieved or updated only when at least one of these is true:</p>
+        <ul>
+          <li>The user is a lawyer or staff member of the firm that created the case.</li>
+          <li>The user is the case owner or the assigned advocate.</li>
+          <li>The user is the assigned FastCorr handler, named correspondent, or office manager for that filing.</li>
+          <li>The user is a senior administrator.</li>
+        </ul>
+        <p>
+          Messengers, signed-out visitors, and lawyers from other firms cannot read the case, its attachments, or its messages.
+          A new case can be opened only by a lawyer of that firm. Deleting a matter takes the owning lawyer or a senior administrator.
+          Reassigning a case takes a firm administrator, the office manager, or a senior administrator.
+        </p>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Record</th>
+                <th>Who can look</th>
+                <th>Who can change it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Clients and invoices</td>
+                <td>Owning firm and a senior administrator</td>
+                <td>Administrators of the owning firm</td>
+              </tr>
+              <tr>
+                <td>Payment receipts</td>
+                <td>Owning firm and a senior administrator</td>
+                <td>The system only. The receipt is not edited afterwards</td>
+              </tr>
+              <tr>
+                <td>Credit balance and ledger</td>
+                <td>Owning firm and a senior administrator</td>
+                <td>The Paystack handler on our server only</td>
+              </tr>
+              <tr>
+                <td>Firm contacts and waiting work</td>
+                <td>Members of the owning firm</td>
+                <td>Administrators of the owning firm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-block" id="staff">
+        <h2>6. FastCorr staff</h2>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Role</th>
+                <th>What they can do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Senior administrator</strong></td>
+                <td>All offices, courts and prices, policy documents, and removal of a staff account</td>
+              </tr>
+              <tr>
+                <td><strong>Office manager</strong></td>
+                <td>Their own office: dispatch, queues, staff allocation, and local support</td>
+              </tr>
+              <tr>
+                <td><strong>Secretary</strong></td>
+                <td>The cases and court jobs assigned to them in that office</td>
+              </tr>
+              <tr>
+                <td><strong>Delivery coordinator</strong></td>
+                <td>The messenger schedule and the deliveries that operation is running</td>
+              </tr>
+              <tr>
+                <td><strong>Correspondent</strong></td>
+                <td>The case they were named on, including the hearing and the court outcome note</td>
+              </tr>
+              <tr>
+                <td><strong>Messenger</strong></td>
+                <td>The delivery they were given. Not the case, the billing, or the client database</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          A message is accepted only when the sender name matches the person who is signed in.
+          A person cannot post as someone else.
+        </p>
+      </section>
+
+      <section class="policy-block" id="messengers">
+        <h2>7. Messengers and proof of handover</h2>
+        <p>Messengers move paper. They do not read the file. Five checks keep it that way.</p>
+        <ol>
+          <li><strong>No matter access.</strong> A messenger cannot view the case, the pleadings, client financial terms, or case messages. They receive the pickup address, the drop-off address, the recipient name, and the tracking barcode.</li>
+          <li><strong>Milestones only.</strong> They may record collected, in transit, or delivered. They cannot change the firm, the price, or the instruction.</li>
+          <li><strong>Stages in order.</strong> A delivery moves Draft, Requested, Assigned, Collected, In transit, Delivered. An uncollected item cannot be marked delivered.</li>
+          <li><strong>Barcode check.</strong> The scan is accepted only when the messenger is signed in, the job is theirs, and the label belongs to that job and stage. The scan records the time and the courier.</li>
+          <li><strong>One courier.</strong> A job can be claimed by only one messenger, and the name written on it is the account they are signed into.</li>
+        </ol>
+      </section>
+
+      <section class="policy-block" id="documents">
+        <h2>8. Documents</h2>
+        <ul>
+          <li>Allowed types are PDF, Word (.doc, .docx), plain text, PNG, and JPG. Executable files are rejected.</li>
+          <li>Each file must be under 10 MB.</li>
+          <li>The file name is cleaned so it cannot be used to hide the file somewhere unexpected.</li>
+          <li>A later upload with the same name does not replace the earlier file.</li>
+          <li>The record notes who uploaded it, which firm it belongs to, and how large it is.</li>
+          <li>A free seat is limited to 1 GB. The upload is refused if the next file would go over that.</li>
+          <li>The app slows a user who uploads more than 10 files, or downloads more than 30, in a single minute.</li>
+          <li>The tracking label carries the tracking number, the job, the firm, and the service. It does not contain the document.</li>
+        </ul>
+        <p>
+          File downloads require an active signed-in session. Treat a document link as private.
+          Short-lived signed links, checked on every download, are the next storage hardening step.
+        </p>
+      </section>
+
+      <section class="policy-block" id="payments">
+        <h2>9. Payments</h2>
+        <p>
+          Card payments go through Paystack, a PCI-DSS Level 1 payment gateway. The key that talks to
+          Paystack stays on FastCorr’s server. It is not built into the lawyer, office, or messenger app.
+        </p>
+        <ul>
+          <li>Starting, checking, and processing a payment require the person to be signed in.</li>
+          <li>A lawyer can start a payment only for their own firm.</li>
+          <li>A Paystack success message is accepted only after its signature is checked. A forged “this was paid” message is dropped.</li>
+          <li>Top-ups, fee deductions, and receipts are append-only. The app cannot edit or delete a card-payment record.</li>
+          <li>A manual credit adjustment requires a senior administrator and writes an audit entry.</li>
+        </ul>
+        <p>Billing redress is described in the <a href="refund-policy.html">Refund Policy</a>.</p>
+      </section>
+
+      <section class="policy-block" id="audit">
+        <h2>10. Records that cannot be quietly changed</h2>
+        <p>After these are saved, nobody using the app can edit or delete them. A new event can be added, under the name of the person who added it.</p>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Record</th>
+                <th>What stays fixed</th>
+                <th>Who may add a new entry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Case activity</td>
+                <td>That entry</td>
+                <td>The system and an allowed action by the owning firm, stamped with that person</td>
+              </tr>
+              <tr>
+                <td>Delivery handover</td>
+                <td>That entry, including time, courier, and signature</td>
+                <td>The assigned messenger and the receiving record</td>
+              </tr>
+              <tr>
+                <td>Staff audit</td>
+                <td>That entry</td>
+                <td>The operations system</td>
+              </tr>
+              <tr>
+                <td>Hearing allocation</td>
+                <td>That entry</td>
+                <td>The assigned correspondent or office staff</td>
+              </tr>
+              <tr>
+                <td>Subscription history</td>
+                <td>That entry</td>
+                <td>The server only</td>
+              </tr>
+              <tr>
+                <td>Card payments</td>
+                <td>That record</td>
+                <td>A verified Paystack message only</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Marking an alert as read does not change what the alert said.</p>
+      </section>
+
+      <section class="policy-block" id="export">
+        <h2>11. Privacy notices and a copy of the firm’s data</h2>
+        <p>In the lawyer app, under Settings, a signed-in lawyer can read four notices:</p>
+        <ul>
+          <li><a href="privacy-policy.html">what we collect, and why</a></li>
+          <li><a href="privacy-policy.html#sharing">who we share it with</a>, including Google Cloud and Paystack</li>
+          <li><a href="privacy-policy.html#retention">how long active cases, archived records, and receipts are kept</a></li>
+          <li><a href="privacy-policy.html#security">how the records are protected</a></li>
+        </ul>
+        <p>
+          Client notices are visible in the lawyer app. Internal operational notices are visible in the office app.
+          Only a senior administrator can change a notice.
+        </p>
+        <p>The firm owns its legal data. A signed-in lawyer can download a spreadsheet of:</p>
+        <ul>
+          <li>the firm profile and user roster</li>
+          <li>registered cases, matter statuses, and court notes</li>
+          <li>delivery history and chain-of-custody logs</li>
+          <li>billing transactions, invoices, and payment receipts</li>
+        </ul>
+      </section>
+
+      <section class="policy-block" id="durability">
+        <h2>12. If someone tries to break in, and if a record is lost</h2>
+        <ul>
+          <li>No account, no access.</li>
+          <li>The case file checks firm, office, assignee, correspondent, owning lawyer, or senior administrator. A messenger account is refused.</li>
+          <li>Staff cannot upgrade their own access.</li>
+          <li>A payment cannot be faked from the app or by a forged payment message.</li>
+          <li>History is append-only. Hiding an event means adding a new event, under your own name.</li>
+          <li>An idle lawyer session locks after two hours.</li>
+        </ul>
+        <p>
+          If a lawyer’s password is stolen, the exposure is that lawyer’s firm. It does not open another firm,
+          the Paystack keys, or the system ledgers.
+        </p>
+        <p>
+          Records and files are stored on Google Cloud with multi-region replication, TLS 1.2 or later in transit,
+          and AES-256 at rest. A new upload does not overwrite the old file. Payment records are written by the server,
+          so a faulty app cannot wipe the payment list.
+        </p>
+      </section>
+
+      <section class="policy-block" id="responsibility">
+        <h2>13. Who looks after what</h2>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Layer</th>
+                <th>Who</th>
+                <th>What they look after</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Buildings, disks, and the connection</td>
+                <td>Google Cloud</td>
+                <td>Physical facilities, AES-256 on disk, and TLS on the network. Google publishes ISO/IEC 27001 and SOC reports for this infrastructure.</td>
+              </tr>
+              <tr>
+                <td>Card payments</td>
+                <td>Paystack</td>
+                <td>PCI-DSS Level 1 card processing. Paystack also holds ISO/IEC 27001 and ISO/IEC 27701.</td>
+              </tr>
+              <tr>
+                <td>Who may open which record</td>
+                <td>FastCorr</td>
+                <td>Firm isolation, role checks, messenger limits, and the permanent history</td>
+              </tr>
+              <tr>
+                <td>The password and the computer</td>
+                <td>The firm</td>
+                <td>Password hygiene, leavers, screen locks, and the downloaded spreadsheet</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          FastCorr is hosted on that certified infrastructure. This page does not say that FastCorr itself holds a separate ISO or SOC certificate.
+        </p>
+      </section>
+
+      <section class="policy-block" id="boundaries">
+        <h2>14. Boundaries and what is planned</h2>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th>Today</th>
+                <th>Planned</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Directory queries</td>
+                <td>Some shared lists, such as firm profiles, user lists, staff directories, court catalogues, court jobs, and hearing dates, can be read by a signed-in person through a direct query. Case files, messages, invoices, receipts, and card payments stay isolated.</td>
+                <td>Tighten those queries so only people on the matter can browse them.</td>
+              </tr>
+              <tr>
+                <td>Document store</td>
+                <td>Uploads are checked for type, the 10 MB cap, and the file name. Public bucket rules are being audited.</td>
+                <td>Short-lived signed download links, checked on every retrieval.</td>
+              </tr>
+              <tr>
+                <td>Second factor</td>
+                <td>Password, reset email, re-authentication, and the two-hour lock.</td>
+                <td>A code by SMS or an authenticator app.</td>
+              </tr>
+              <tr>
+                <td>Session end</td>
+                <td>The lawyer app locks the screen after two hours.</td>
+                <td>Cancel the server token immediately when the password changes.</td>
+              </tr>
+              <tr>
+                <td>Upload slowdown</td>
+                <td>10 uploads or 30 downloads a minute, enforced in the app.</td>
+                <td>Move that limit to the network edge.</td>
+              </tr>
+              <tr>
+                <td>Firm roles</td>
+                <td>FastCorr staff roles are locked. A lawyer’s title inside the firm is informational.</td>
+                <td>Hard firm-admin and firm-associate limits in the lawyer app.</td>
+              </tr>
+              <tr>
+                <td>Assurance reports</td>
+                <td>Google Cloud backup and recovery for the hosting infrastructure is operational.</td>
+                <td>Publish penetration-test summaries in the firm admin area.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="policy-block" id="firm-duties">
+        <h2>15. What we ask of the firm</h2>
+        <ul>
+          <li>Invite only people who should see the firm’s matters, and disable an account when someone leaves.</li>
+          <li>Use a strong unique password. Do not share it.</li>
+          <li>Lock the computer. The two-hour timer is a backstop.</li>
+          <li>Treat document links as private.</li>
+          <li>Store a downloaded export in access-restricted firm storage.</li>
+        </ul>
+      </section>
+
+      <section class="policy-block" id="qa">
+        <h2>16. Straight answers</h2>
+        <div class="policy-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Question</th>
+                <th>Answer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Can a lawyer at another firm open our cases or billing?</td>
+                <td>No. Firm isolation is enforced on the data.</td>
+              </tr>
+              <tr>
+                <td>Can a messenger read the pleadings or the case messages?</td>
+                <td>No. They receive delivery details only: addresses, the recipient name, and the barcode.</td>
+              </tr>
+              <tr>
+                <td>Are passwords stored in plain text?</td>
+                <td>No. They are hashed. We never email a password.</td>
+              </tr>
+              <tr>
+                <td>Can the app mark a bill as paid?</td>
+                <td>No. Paystack and our server write the payment, after the message is checked.</td>
+              </tr>
+              <tr>
+                <td>Is data encrypted in transit and at rest?</td>
+                <td>Yes. TLS 1.2 or later in transit, and AES-256 at rest.</td>
+              </tr>
+              <tr>
+                <td>Can support staff see our matters?</td>
+                <td>Office staff see the matters assigned to their office, in order to do the filing and delivery. That access is written to the staff audit.</td>
+              </tr>
+              <tr>
+                <td>What if a lawyer leaves?</td>
+                <td>A firm administrator disables that account. Access follows the live account.</td>
+              </tr>
+              <tr>
+                <td>Can handover history be edited?</td>
+                <td>No. Handover times, signatures, and payment records stay as they were written.</td>
+              </tr>
+              <tr>
+                <td>Do you require a second factor?</td>
+                <td>Not yet. It is on the roadmap. Today: password, session token, re-authentication, and the two-hour lock.</td>
+              </tr>
+              <tr>
+                <td>Are document links private?</td>
+                <td>Downloads require a signed-in session. Treat any link you hold as confidential.</td>
+              </tr>
+              <tr>
+                <td>Can the firm take a copy of its data?</td>
+                <td>Yes. A signed-in lawyer can export the firm profile, roster, cases, deliveries, and billing from Settings.</td>
+              </tr>
+              <tr>
+                <td>Are you ISO 27001 or SOC 2 certified?</td>
+                <td>The platform runs on Google Cloud, which holds ISO/IEC 27001 and SOC 1, SOC 2, and SOC 3. Paystack holds PCI-DSS Level 1, ISO/IEC 27001, and ISO/IEC 27701. FastCorr does not claim a separate certificate of its own.</td>
+              </tr>
+              <tr>
+                <td>Do you comply with POPIA?</td>
+                <td>Yes. The product is built with firm isolation, role checks, append-only history, in-app privacy notices, and a firm data export. See <a href="compliance.html">Compliance</a>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="policy-footnote">
+        This is the client security policy effective 26 November 2026. Related pages:
+        <a href="privacy-policy.html">Privacy Policy</a>,
+        <a href="terms-of-service.html">Terms of Service</a>,
+        <a href="cookie-policy.html">Cookie Policy</a>,
+        <a href="compliance.html">Compliance</a>, and
+        <a href="refund-policy.html">Refund Policy</a>.
+        Questions: <a href="mailto:info@fastcorr.co.za">info@fastcorr.co.za</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo-with-tag.png" alt="FastCorr — Your leading correspondent and messenger" class="footer-logo" />
+      </div>
+      <div class="footer-meta">
+        <p>Legal Correspondent Management System</p>
+        <p class="footer-links">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">·</span>
+          <a href="security-policy.html" aria-current="page">Security Policy</a>
+          <span aria-hidden="true">·</span>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span aria-hidden="true">·</span>
+          <a href="terms-of-service.html">Terms of Service</a>
+          <span aria-hidden="true">·</span>
+          <a href="cookie-policy.html">Cookie Policy</a>
+          <span aria-hidden="true">·</span>
+          <a href="compliance.html">Compliance</a>
+          <span aria-hidden="true">·</span>
+          <a href="refund-policy.html">Refund Policy</a>
+        </p>
+        <p>Sales: <a href="mailto:brian@fastcorr.co.za">brian@fastcorr.co.za</a> · General: <a href="mailto:info@fastcorr.co.za">info@fastcorr.co.za</a> · Technical: <a href="mailto:danny@fastcorr.co.za">danny@fastcorr.co.za</a></p>
+        <p>Brian Jacobs · <a href="tel:+27847360178">+27 84 736 0178</a></p>
+        <p>&copy; <span id="year"></span> FastCorr. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
